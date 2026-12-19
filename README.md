@@ -4,6 +4,8 @@
 
 🔗 **Site en ligne** : https://metrics-services.vercel.app
 
+![Page d'accueil de Metrics AI](./screenshots/accueil.png)
+
 > Ce dépôt présente le projet publiquement. Le code source est privé — voir [Metrics_AI_source](https://github.com/ernestjesutinafaton-maker/Metrics_AI_source) (accès sur demande).
 
 ---
@@ -24,12 +26,12 @@ Deux façons de trouver une niche :
 
 Chaque niche est notée sur plusieurs critères (croissance, saturation, accessibilité, engagement) et accompagnée d'un calendrier et de scripts.
 
-![Page tarifs](./screenshots/tarifs.png)
+**Trois façons de commencer** : *mode découverte* (l'app propose les meilleures niches du moment), *mode validation* (tu as une idée de niche : elle est évaluée honnêtement, croissance, concurrence, accessibilité) ou *création rapide* (juste une vidéo, avec un script et un plan de tournage prêts).
 
 ### 📅 Accompagnement jour par jour
 Une fois la niche choisie, un calendrier complet guide le créateur : quoi apprendre, quoi filmer, quand publier — avec les outils gratuits exacts à utiliser.
 
-![Podium des meilleures niches](./screenshots/niches-podium.png)
+![Un jour du calendrier : apprendre, produire, publier](./screenshots/calendrier-jour.png)
 
 ### 🎬 Vidéo Express
 Script généré par IA + plan de tournage + voix off (plusieurs voix disponibles) + visuels libres de droits assemblés automatiquement en vidéo téléchargeable.
@@ -38,7 +40,7 @@ Script généré par IA + plan de tournage + voix off (plusieurs voix disponible
 Fils d'entraide par niche (persistants même si la niche sort des tendances), messagerie privée et de groupe entre créateurs, modération automatique par IA.
 
 ### 🛠️ Panneau admin
-Dashboard, activité, gestion des utilisateurs, modération, et un créateur de règles de modération assisté par IA (décrire un cas d'usage en langage naturel, l'IA génère la règle).
+Protégé par une authentification à deux facteurs et une limite de requêtes stricte. Dashboard, activité, gestion des utilisateurs, modération, et un créateur de règles de modération assisté par IA (décrire un cas d'usage en langage naturel, l'IA génère la règle).
 
 ---
 
@@ -61,7 +63,7 @@ Dashboard, activité, gestion des utilisateurs, modération, et un créateur de 
 - **IA** : Claude (modération, génération de scripts/règles, évaluation d'accessibilité)
 - **Données externes** : YouTube Data API, GNews/Mediastack/NewsAPI (actualités), Pexels/Pixabay (visuels libres de droits)
 - **Hébergement** : Vercel (frontend) + Railway (backend)
-- **Paiement** : PayPal Subscriptions
+- **Paiement** : PayPal Subscriptions (abonnement mensuel ou annuel, annulable à tout moment ; les prix sont affichés sur la page Tarifs du site)
 
 ---
 
